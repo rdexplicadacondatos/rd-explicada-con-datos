@@ -1,5 +1,6 @@
 cff-version: 1.2.0
-message: "Cita este repositorio y también la publicación original de los datos. FI-001 utiliza una transcripción aún no cotejada íntegramente con la ONE."
+message: "Cita el repositorio y el Cuadro 4 del Informe General del X Censo de la ONE al utilizar los datos de FI-001."
+repository-code: "https://github.com/rdexplicadacondatos/rd-explicada-con-datos"
 title: "RD explicada con datos: investigaciones reproducibles"
 authors:
   - name: "RD explicada con datos"

@@ -2,4 +2,4 @@
 
 La [matriz de trazabilidad](matriz_trazabilidad.csv) relaciona preguntas, afirmaciones descriptivas, columnas utilizadas, resultados calculados y límites de interpretación.
 
-La matriz sirve para comprobar los indicadores y distinguir entre el resultado matemático y la fuente de la cual se transcribieron los datos. **No certifica que las cifras transcritas coincidan fila por fila con el documento de la ONE**; consulta la [ficha de procedencia](../data/PROCEDENCIA.md).
+Los tres hallazgos se desarrollan en la [ficha del episodio](../README.md#tres-hallazgos). El [cotejo documental](../data/PROCEDENCIA.md) compara la transcripción con la ONE. El [verificador](../scripts/verificar_datos.py) recalcula los indicadores a partir de esa transcripción.

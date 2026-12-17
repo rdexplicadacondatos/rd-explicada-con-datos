@@ -14,6 +14,6 @@ Se permite su consulta desde este repositorio. Por el momento **no se declara aq
 
 Los organismos que producen los datos conservan los derechos o condiciones de reutilización aplicables a sus materiales. La posibilidad de consultar un informe o una tabla **no equivale por sí sola** a poder redistribuir cualquiera de sus componentes bajo la licencia MIT.
 
-FI-001 contiene un **CSV transcrito manual o estructuradamente a partir de una tabla atribuida a la ONE**. No es un archivo oficial suministrado por la institución ni está cotejado íntegramente con la publicación original. El enlace al documento fuente fue reportado como no disponible: [ver procedencia y límites de verificación](../episodios/FI001-demografia/data/PROCEDENCIA.md).
+El equipo transcribió y cotejó las cifras de FI-001 con el [Cuadro 4 del Informe General del X Censo de la ONE, página 66](https://www.one.gob.do/media/xebmyq12/informe-general-xcnpv.pdf#page=66). El cotejo documenta la coincidencia de los valores. Las condiciones de redistribución requieren una revisión independiente. Consulta la [ficha de procedencia](../episodios/FI001-demografia/data/PROCEDENCIA.md).
 
 Antes de reutilizar o republicar datos o geometrías de terceros, identifica su fuente exacta y comprueba las condiciones correspondientes. No atribuimos aquí una licencia universal a toda la información del portal `datos.gob.do` ni a todas las publicaciones de la ONE.

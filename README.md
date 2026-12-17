@@ -10,7 +10,11 @@ Este repositorio acompaña al canal **RD explicada con datos**, un proyecto inde
 |---|---|---|
 | [FI-001 · Demografía](episodios/FI001-demografia/README.md) | ¿Dónde se concentró el aumento de la población entre los censos de 2010 y 2022? | [Laboratorio interactivo](episodios/FI001-demografia/notebooks/FI001_explora_los_censos_2010_2022.ipynb) · [Procedencia](episodios/FI001-demografia/data/PROCEDENCIA.md) · [Evidencias](episodios/FI001-demografia/investigacion/matriz_trazabilidad.csv) |
 
-> **Importante sobre FI-001.** Los datos provinciales se ofrecen como **una transcripción estructurada de una tabla atribuida a la Oficina Nacional de Estadística (ONE)**, no como un CSV oficial descargado de la ONE. La transcripción supera controles de coherencia interna, pero **no se ha cotejado todavía fila por fila con la publicación original**. El enlace de referencia al PDF fue reportado como no disponible. Consulta la [ficha de procedencia](episodios/FI001-demografia/data/PROCEDENCIA.md) antes de citar o reutilizar las cifras.
+## Tres hallazgos de FI-001
+
+Santiago ganó habitantes y perdió peso nacional. La Altagracia registró el mayor crecimiento porcentual. Tres provincias concentraron el 51.70 % del aumento nacional. [Consulta los cálculos de cada hallazgo](episodios/FI001-demografia/README.md#tres-hallazgos).
+
+El equipo transcribió los datos y cotejó los 32 territorios con el [Cuadro 4 del Informe General del X Censo de la ONE, página 66](https://www.one.gob.do/media/xebmyq12/informe-general-xcnpv.pdf#page=66). La [ficha de procedencia](episodios/FI001-demografia/data/PROCEDENCIA.md) detalla el alcance del cotejo y las condiciones que quedan por revisar.
 
 ## Aprende investigando
 

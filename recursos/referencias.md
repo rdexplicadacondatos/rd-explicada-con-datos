@@ -8,4 +8,4 @@ Estos sitios permiten localizar información y documentación de interés genera
 
 **Cómo citar:** para cada análisis conviene identificar el documento, tabla o conjunto de datos específico, su institución responsable y el estado de verificación. Un enlace al portal general **no sustituye** una referencia a la fuente utilizada.
 
-En FI-001, la transcripción se atribuye al *Informe General del X Censo Nacional de Población y Vivienda 2022* de la ONE; el enlace concreto utilizado anteriormente fue reportado como no disponible. Consulta la [ficha de procedencia](../episodios/FI001-demografia/data/PROCEDENCIA.md).
+FI-001 utiliza el [Cuadro 4 del Informe General del X Censo de la ONE, página 66](https://www.one.gob.do/media/xebmyq12/informe-general-xcnpv.pdf#page=66). Consulta el [método de transcripción y cotejo](../episodios/FI001-demografia/data/PROCEDENCIA.md).

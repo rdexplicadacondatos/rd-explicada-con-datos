@@ -1,26 +1,19 @@
-# Laboratorio de datos: ¿Dónde creció la República Dominicana?
+# Laboratorio de FI-001 · ¿Dónde creció la República Dominicana?
 
-**Notebook:** [FI001_explora_los_censos_2010_2022.ipynb](FI001_explora_los_censos_2010_2022.ipynb)  
-**Nivel:** inicial–intermedio · Python, Pandas y Matplotlib
-
-En este laboratorio formularás hipótesis, comprobarás la estructura de un conjunto de datos, calcularás indicadores y explorarás cómo cambia una conclusión según la métrica elegida. Los ejercicios están pensados para modificar código y contrastar interpretaciones, no solo observar resultados terminados.
+Nivel inicial a intermedio. Usarás Python, listas de diccionarios y gráficos SVG en IPython.
 
 ## Empezar
 
-Desde la raíz del repositorio:
+Sigue las [instrucciones de instalación](../../../README.md#ejecutar-fi-001) y abre el [notebook](FI001_explora_los_censos_2010_2022.ipynb) en JupyterLab. Ejecuta las celdas en orden. En GitHub puedes consultar los ejemplos guardados. Para mover los selectores necesitas ejecutar las celdas en Jupyter con ipywidgets.
 
-```bash
-python -m pip install -r requirements.txt
-cd episodios/FI001-demografia
-jupyter lab
-```
+## Tres experimentos
 
-Abre el notebook y ejecuta las celdas de arriba hacia abajo. Los selectores de `ipywidgets` funcionan al ejecutar el notebook en Jupyter; GitHub muestra principalmente sus resultados estáticos.
+1. Selecciona Santiago o ejecuta `explorar_provincia("Santiago")`. ¿Por qué baja su participación si aumentó su población?
+2. Ejecuta `mostrar_ranking("Crecimiento porcentual", 8)` y compara con el ranking de habitantes adicionales. ¿Qué lugar ocupa La Altagracia en cada uno?
+3. En la sección 6 cambia la lista a `["Santiago", "Azua", "La Vega"]`. Ejecuta la celda de selección y compara el resultado con las tres provincias de mayor aumento.
 
-## Datos y cautelas
+Para experimentar con los datos crea una copia con `prueba = [fila.copy() for fila in filas]`. El ejemplo de pandas de la sección 8 es opcional. Para probarlo instala pandas en el mismo entorno con `python -m pip install pandas`.
 
-La tabla de población es una **transcripción estructurada atribuida a una publicación de la ONE**, no una descarga oficial en CSV. **Aún no hay cotejo de cifras fila por fila con la tabla original**, cuyo enlace anterior fue reportado como no disponible. Los controles automatizados comprueban consistencia interna, no autenticidad documental. Lee [PROCEDENCIA.md](../data/PROCEDENCIA.md) antes de citar los resultados.
+## Conservar resultados
 
-## Experimenta sin alterar la fuente
-
-Modifica copias de los `DataFrame` dentro de Jupyter. El notebook no sobrescribe los CSV, no exporta archivos automáticamente y permite reiniciar el kernel para volver a los datos iniciales.
+El notebook lee los CSV y presenta las tablas y los gráficos en la sesión. Si exportas una figura o tabla, indica la pregunta, el período, la unidad, los parámetros y la [fuente cotejada](../data/PROCEDENCIA.md). Antes de compartir tus resultados distingue el crecimiento acumulado de la tasa anual y los porcentajes de los puntos porcentuales.

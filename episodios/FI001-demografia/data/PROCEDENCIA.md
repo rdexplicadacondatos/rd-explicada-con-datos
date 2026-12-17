@@ -1,22 +1,19 @@
 # Procedencia y estado de verificación de FI-001
 
-## Referencia bibliográfica identificada
+## Fuente y cotejo
 
-**Institución:** Oficina Nacional de Estadística de la República Dominicana (ONE).  
-**Publicación atribuida:** *Informe General del X Censo Nacional de Población y Vivienda 2022*.  
-**Tabla de referencia:** Cuadro 4, página impresa 33, según los apuntes conservados de la investigación. **La localización exacta no ha podido cotejarse de nuevo** con el PDF original.
+Oficina Nacional de Estadística de la República Dominicana (ONE). [Informe General del X Censo Nacional de Población y Vivienda 2022](https://www.one.gob.do/media/xebmyq12/informe-general-xcnpv.pdf#page=66), Cuadro 4, página 66 de la edición enlazada.
 
-**Enlace anterior de referencia (reportado como roto):**  
-`https://www.one.gob.do/media/vw4cxetq/informe-general-xcnpv-version-digital.pdf`
+El 17 de diciembre de 2026 se comparó la transcripción del equipo con la tabla de esa edición, por territorio y sin distinguir mayúsculas. Coincidieron las 64 poblaciones y las 32 tasas medias anuales. Se conservó la grafía «La Vega» para «La vega». El cuadro registra 64,614 habitantes en Elías Piña en 2022.
 
-El enlace se conserva únicamente para identificar la referencia utilizada. **No se afirma que esté operativo ni que se haya descargado un documento de él durante esta revisión.** Para localizar otra copia, consulta el [sitio de la ONE](https://www.one.gob.do/) o su catálogo de publicaciones.
+La referencia anterior apuntaba a otra dirección del PDF y a la página 33. La página 66 corresponde a la edición consultada para este cotejo. Se conservaron los valores originales del CSV.
 
 ## Qué contienen los archivos
 
-- `raw/poblacion_provincial_rd_2010_2022_ONE.csv`: **transcripción estructurada**, no CSV oficial de la ONE. El sufijo `ONE` identifica la institución a la que se atribuye la tabla, no el origen directo del archivo digital.
+- `raw/poblacion_provincial_rd_2010_2022_ONE.csv`: **transcripción estructurada**, no CSV oficial de la ONE. El sufijo `ONE` identifica la institución a la que corresponde la tabla, no el origen directo del archivo digital.
 - `processed/fi001_indicadores_provinciales_2010_2022.csv`: indicadores calculados a partir de la transcripción.
 
-**Unidad de análisis:** 31 provincias y Distrito Nacional (32 registros). Los datos de origen contienen poblaciones de 2010 y 2022 y una tasa anual atribuida a la tabla de la ONE. Esa tasa no debe confundirse con el crecimiento acumulado entre censos.
+**Unidad de análisis:** 31 provincias y Distrito Nacional (32 registros). Los datos de origen contienen poblaciones de 2010 y 2022 y la tasa media anual publicada por la ONE. Esa tasa no debe confundirse con el crecimiento acumulado entre censos.
 
 ## Cómo se comprueba la coherencia interna
 
@@ -32,10 +29,12 @@ En el archivo procesado:
 
 El archivo procesado incluye también una tasa anual aproximada calculada suponiendo **12 años exactos** entre fechas. Se mantiene únicamente como comparación matemática: no es una estimación oficial equivalente a la tasa media anual de la ONE.
 
-## Qué no ha sido posible verificar
+## Reproducir y verificar
 
-**No se realizó un cotejo independiente de cada fila con el documento original.** Los controles anteriores validan operaciones y sumas, pero no acreditan la exactitud de una transcripción, su representatividad, la comparabilidad integral de ambos censos ni su licencia de redistribución.
+Desde la raíz ejecuta `python episodios/FI001-demografia/scripts/verificar_datos.py`. Solo requiere Python 3.10 o posterior. El script comprueba la huella SHA-256 de la transcripción cotejada tras normalizar los saltos de línea y omitir la marca BOM. Si cambia la tabla o el orden de sus filas, revisa la fuente antes de actualizar la huella. Para obtener los indicadores recalculados en un archivo nuevo añade `--exportar ../indicadores.csv` y elige una ruta fuera del repositorio. El script rechaza destinos existentes.
 
-El valor de **Elías Piña para 2022 (64,614)** figura en la transcripción. Al no disponer de una copia accesible y cotejada de la tabla original, debe recibir la misma cautela que las restantes cifras; no se atribuye una discrepancia a ninguna fuente secundaria no identificada.
+La tasa aproximada es `100 × ((población 2022 / población 2010) ** (1 / 12) − 1)`. La última columna resta la tasa publicada a la aproximada, en puntos porcentuales. Se calculan los indicadores antes de redondear a dos decimales para el lector. La comprobación admite diferencias absolutas de hasta 10⁻⁹ en los indicadores decimales.
 
-No se incorporan archivos cartográficos de terceros en este repositorio sin examinar sus condiciones de uso.
+## Alcance
+
+El cotejo cubre el Cuadro 4. La comparabilidad metodológica integral entre los censos y las condiciones de redistribución requieren revisión independiente. Consulta la [política de fuentes](../../../docs/licencias-y-fuentes.md).
